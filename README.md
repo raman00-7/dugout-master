@@ -1,6 +1,10 @@
 # Dugout Master 🏏
 
-Dugout Master is a real-time IPL Coaching Simulation Engine. It acts as a "Shadow Captain" platform, allowing cricket fans to make tactical field placements and bowling changes synced with live matches, and scores their tactical IQ using an Analytical Merit algorithm.
+**Built for the Agentic Premier League by Google**
+
+Dugout Master was developed as a submission for Google's Agentic Premier League. The goal was to demonstrate how AI and modern full-stack development can create highly interactive, real-time sports simulations. 
+
+It acts as a "Shadow Captain" platform, allowing cricket fans to make tactical field placements and bowling changes synced with live matches, and scores their tactical IQ using an Analytical Merit algorithm.
 
 ## Features
 - **Live Match Integration:** Automatically syncs with live cricket data to populate the current match and bowling squad.
